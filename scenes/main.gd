@@ -44,4 +44,4 @@ func _unhandled_input(event: InputEvent) -> void:
 func _on_start_pressed() -> void:
 	GameState.start_new_run()
 	AudioManager.play_confirm()
-	_status_label.text = "Run active | Seed: %d | Score: %d" % [GameState.run_seed, GameState.score]
+	get_tree().change_scene_to_file("res://scenes/court/court_scene.tscn")
