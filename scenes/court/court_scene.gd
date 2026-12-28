@@ -75,8 +75,8 @@ func _build_environment_and_camera() -> void:
 	_camera = Camera3D.new()
 	_camera.fov = 52.0
 	_camera.position = Vector3(0.0, 14.0, 21.0)
-	_camera.look_at(Vector3(0.0, 1.0, 0.0))
 	add_child(_camera)
+	_camera.look_at(Vector3(0.0, 1.0, 0.0))
 
 func _build_court() -> void:
 	# Hardwood floor
